@@ -1,0 +1,6 @@
+langchain
+faiss-cpu
+sentence-transformers
+scikit-learn
+transformers
+huggingface_hub

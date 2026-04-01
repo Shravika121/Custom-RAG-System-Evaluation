@@ -1,0 +1,1 @@
+In 1994, Peter Shor developed Shor's algorithm, which can factor large numbers exponentially faster than classical algorithms. This has major implications for cryptography.

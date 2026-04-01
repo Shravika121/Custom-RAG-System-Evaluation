@@ -1,0 +1,1 @@
+Quantum entanglement is a phenomenon where qubits become interconnected, such that the state of one qubit instantly affects another, regardless of distance.

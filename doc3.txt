@@ -1,0 +1,1 @@
+Grover's algorithm, introduced in 1996, allows searching an unsorted database in O(√N) time, providing a quadratic speedup over classical algorithms.

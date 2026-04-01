@@ -1,0 +1,1 @@
+Quantum computing began in the 1980s when physicist Richard Feynman proposed that classical computers cannot efficiently simulate quantum systems. He suggested building computers based on quantum mechanics.

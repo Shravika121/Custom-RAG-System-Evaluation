@@ -1,0 +1,1 @@
+Major companies like IBM, Google, and Microsoft are actively developing quantum computers. Google's Sycamore processor demonstrated quantum supremacy in 2019.

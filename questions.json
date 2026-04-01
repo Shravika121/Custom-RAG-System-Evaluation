@@ -1,0 +1,30 @@
+[
+  {
+    "question": "Who proposed quantum computing?",
+    "answer": "Richard Feynman proposed quantum computing."
+  },
+  {
+    "question": "What is Shor's algorithm used for?",
+    "answer": "Shor's algorithm is used for factoring large numbers."
+  },
+  {
+    "question": "What advantage does Grover's algorithm provide?",
+    "answer": "It provides quadratic speedup for searching."
+  },
+  {
+    "question": "What is a qubit?",
+    "answer": "A qubit is a quantum bit that can exist in superposition."
+  },
+  {
+    "question": "What is quantum entanglement?",
+    "answer": "It is a phenomenon where qubits are interconnected."
+  },
+  {
+    "question": "Which companies are working on quantum computing?",
+    "answer": "IBM, Google, and Microsoft are working on quantum computing."
+  },
+  {
+    "question": "What is quantum supremacy?",
+    "answer": "It is when a quantum computer outperforms classical computers."
+  }
+]
